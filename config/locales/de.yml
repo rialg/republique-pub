@@ -37,12 +37,19 @@ de:
     self_follow_error: Es ist nicht erlaubt, deinem eigenen Konto zu folgen
   admin:
     account_actions:
-      action: Aktion ausführen
       already_silenced: Dieses Konto wurde bereits eingeschränkt.
       already_suspended: Dieses Konto wurde bereits gesperrt.
       notification_title: Benachrichtigungen und Nachrichten
       text_box_title: Auswirkungen dieser Aktion
       title: 'Moderationsmaßnahme für @%{acct}:'
+      types:
+        delete: Beiträge löschen
+        disable: Konto einfrieren
+        mark_as_sensitive: Beiträge mit einer Inhaltswarnung versehen
+        none: Verwarnen
+        sensitive: Profil mit einer Inhaltswarnung versehen
+        silence: Konto einschränken
+        suspend: Konto sperren
     account_moderation_notes:
       create: Notiz abspeichern
       created_msg: Moderationshinweis erfolgreich abgespeichert!
@@ -233,6 +240,7 @@ de:
         destroy_account: Kontodaten löschen
         destroy_announcement: Ankündigung löschen
         destroy_canonical_email_block: E-Mail-Sperre entfernen
+        destroy_collection: Sammlung löschen
         destroy_custom_emoji: Eigenes Emojis löschen
         destroy_domain_allow: Erlaube das Löschen von Domains
         destroy_domain_block: Domain-Sperre entfernen
@@ -247,11 +255,11 @@ de:
         disable_2fa_user: 2FA deaktivieren
         disable_custom_emoji: Eigenes Emoji deaktivieren
         disable_relay: Relais deaktivieren
-        disable_sign_in_token_auth_user: E-Mail-Token-Authentisierung für dieses Konto deaktivieren
+        disable_sign_in_token_user: E-Mail-Token-Authentisierung deaktivieren
         disable_user: Profil deaktivieren
         enable_custom_emoji: Eigenes Emoji aktivieren
         enable_relay: Relais aktivieren
-        enable_sign_in_token_auth_user: E-Mail-Token-Authentisierung für dieses Konto aktivieren
+        enable_sign_in_token_user: E-Mail-Token-Authentisierung aktivieren
         enable_user: Benutzer*in aktivieren
         memorialize_account: Gedenkkonto
         promote_user: Benutzer*in hochstufen
@@ -259,6 +267,7 @@ de:
         reject_appeal: Einspruch ablehnen
         reject_user: Profil ablehnen
         remove_avatar_user: Profilbild entfernen
+        remove_header_user: Titelbild entfernen
         reopen_report: Meldung wieder eröffnen
         resend_user: Bestätigungs-E-Mail erneut zuschicken
         reset_password_user: Passwort zurücksetzen
@@ -272,6 +281,7 @@ de:
         unsilence_account: Konto nicht mehr stummschalten
         unsuspend_account: Kontosperre aufheben
         update_announcement: Ankündigung aktualisieren
+        update_collection: Sammlung aktualisieren
         update_custom_emoji: Eigenes Emoji aktualisieren
         update_domain_block: Domain-Sperre aktualisieren
         update_ip_block: IP-Regel aktualisieren
@@ -320,11 +330,11 @@ de:
         disable_2fa_user_html: "%{name} deaktivierte die Zwei-Faktor-Authentisierung für %{target}"
         disable_custom_emoji_html: "%{name} deaktivierte das Emoji %{target}"
         disable_relay_html: "%{name} deaktivierte das Relais %{target}"
-        disable_sign_in_token_auth_user_html: "%{name} deaktivierte die E-Mail-Token-Authentisierung für %{target}"
+        disable_sign_in_token_user_html: "%{name} deaktivierte die E-Mail-Token-Authentisierung für %{target}"
         disable_user_html: "%{name} deaktivierte den Zugang für %{target}"
         enable_custom_emoji_html: "%{name} aktivierte das Emoji %{target}"
         enable_relay_html: "%{name} aktivierte das Relais %{target}"
-        enable_sign_in_token_auth_user_html: "%{name} aktivierte die E-Mail-Token-Authentisierung für %{target}"
+        enable_sign_in_token_user_html: "%{name} aktivierte die E-Mail-Token-Authentisierung für %{target}"
         enable_user_html: "%{name} aktivierte den Zugang für %{target}"
         listable_tag_html: darf vorgeschlagen werden
         memorialize_account_html: "%{name} wandelte das Konto von %{target} in eine Gedenkseite um"
@@ -336,6 +346,7 @@ de:
         reject_appeal_html: "%{name} lehnte den Einspruch gegen eine Moderationsmaßnahme von %{target} ab"
         reject_user_html: "%{name} hat die Registrierung von %{target} abgelehnt"
         remove_avatar_user_html: "%{name} entfernte das Profilbild von %{target}"
+        remove_header_user_html: "%{name} entfernte das Titelbild von %{target}"
         reopen_report_html: "%{name} öffnete die Meldung %{target} wieder"
         resend_user_html: "%{name} verschickte erneut die E-Mail-Bestätigung für %{target}"
         reset_password_user_html: "%{name} setzte das Passwort von %{target} zurück"
@@ -792,6 +803,7 @@ de:
         '31556952': 1 Jahr
         '86400': 1 Tag
         '94670856': 3 Jahre
+      format_error: Verwende eine vollständige IP-Adresse oder einen CIDR-Block.
       new:
         title: Neue IP-Regel erstellen
       no_ip_block_selected: Keine IP-Regeln wurden geändert, weil keine ausgewählt wurde(n)
@@ -870,14 +882,15 @@ de:
       title: Beziehungen von %{acct}
     relays:
       add_new: Neues Relais hinzufügen
+      bidirectional: Bidirektional
       delete: Entfernen
       description_html: Ein <strong>Föderierungsrelay</strong> ist ein vermittelnder Server, der eine große Anzahl öffentlicher Beiträge zwischen Servern, die das Relais abonnieren und zu ihm veröffentlichen, austauscht.<strong> Es kann kleinen und mittleren Servern dabei helfen, Inhalte des Fediverse zu entdecken</strong>, was andernfalls das manuelle Folgen anderer Leute auf externen Servern durch lokale Nutzer*innen erfordern würde.
       disable: Ausschalten
       disabled: Ausgeschaltet
       enable: Einschalten
-      enable_hint: Sobald aktiviert, wird dein Server alle öffentlichen Beiträge dieses Relais abonnieren und alle öffentlichen Beiträge dieses Servers an dieses senden.
       enabled: Eingeschaltet
-      inbox_url: Relay-URL
+      opt_in: Opt-in
+      opt_out: Opt-out
       pending: Warte auf Zustimmung des Relays
       save_and_enable: Speichern und aktivieren
       setup: Neues Relais verbinden
@@ -903,7 +916,7 @@ de:
         silence_description_html: Das Konto wird nur für diejenigen sichtbar sein, die dem Konto bereits folgen oder es manuell aufrufen. Die Reichweite wird dadurch stark eingeschränkt und alle Meldungen zu diesem Konto werden geschlossen. Die Entscheidung kann jederzeit rückgängig gemacht werden.
         suspend_description_html: Das Konto und dessen Inhalte werden nicht mehr aufrufbar sein und ggf. gelöscht. Eine Interaktion mit dem Konto wird unmöglich und alle Meldungen zu diesem Konto werden geschlossen. Die Entscheidung kann innerhalb von 30 Tagen rückgängig gemacht werden.
         warn_description_html: Dem Konto eine Warnung zusenden, ohne dabei eine andere Aktion vorzunehmen.
-      actions_description_html: Entscheide, welche Maßnahmen du zum Klären dieser Meldung ergreifen möchtest. Wenn du eine Strafmaßnahme gegen das gemeldete Konto ergreifst, erhält es eine E-Mail-Benachrichtigung, sofern nicht die <strong>Spam</strong>-Kategorie ausgewählt ist.
+      actions_description_html: Entscheide, welche Maßnahmen du zum Klären dieser Meldung ergreifen möchtest. Wenn du eine Strafmaßnahme gegen das gemeldete Konto ergreifst, erhält es eine E-Mail-Benachrichtigung, die du anpassen kannst, sofern nicht die <strong>Spam</strong>-Kategorie ausgewählt ist.
       actions_description_remote_html: Entscheide, welche Maßnahmen du zum Klären dieser Meldung ergreifen möchtest. Dies wirkt sich lediglich darauf aus, wie <strong>dein</strong> Server mit diesem externen Konto kommuniziert und dessen Inhalt handhabt.
       actions_no_posts: Diese Meldung enthält keine zu löschenden Beiträge
       add_to_report: Meldung ergänzen
@@ -956,6 +969,10 @@ de:
       statuses: Beiträge (%{count})
       statuses_description_html: Beanstandete Inhalte werden in der Kommunikation mit dem gemeldeten Konto erwähnt
       summary:
+        account_action_preamble_html:
+          one: Aus Meldung <a href="%{report_path}">Nr. %{report}</a> mit %{count} ausgewählten Beitrag
+          other: Aus Meldung <a href="%{report_path}">Nr. %{report}</a> mit %{count} ausgewählten Beiträgen
+          zero: Aus Meldung <a href="%{report_path}">Nr. %{report}</a> ohne ausgewählte Beiträge
         action_preambles:
           delete_html: 'Du bist dabei, einige Beiträge von <strong>@%{acct}</strong> zu <strong>entfernen</strong>. Dies wird:'
           disable_html: 'Du bist dabei, das Konto von <strong>@%{acct}</strong> <strong>einzufrieren</strong>. Dies wird:'

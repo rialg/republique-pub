@@ -43,7 +43,6 @@ sk:
     self_follow_error: Nieje povolené nasledovať svoj vlastný účet
   admin:
     account_actions:
-      action: Vykonaj
       already_silenced: Tento účet už bol obmedzený.
       already_suspended: Tento účet už bol vylúčený.
     account_moderation_notes:
@@ -252,11 +251,9 @@ sk:
         disable_2fa_user: Vypni dvoj-faktorové overovanie
         disable_custom_emoji: Vypni vlastné emotikony
         disable_relay: Vypnúť preposielací server
-        disable_sign_in_token_auth_user: Vypnúť overovanie používateľa kódom z e-mailu
         disable_user: Deaktivuj užívateľa
         enable_custom_emoji: Povoľ vlastné emotikony
         enable_relay: Zapnúť preposielací server
-        enable_sign_in_token_auth_user: Zapnúť overovanie používateľa kódom z e-mailu
         enable_user: Povoľ užívateľa
         memorialize_account: Zmena na „in memoriam“
         promote_user: Povýš užívateľskú rolu
@@ -324,11 +321,9 @@ sk:
         disable_2fa_user_html: "%{name} zrušil povinnosť dvojfaktorového overenia pre používateľa %{target}"
         disable_custom_emoji_html: "%{name} vypol emoji %{target}"
         disable_relay_html: "%{name} vypol preposielací server %{target}"
-        disable_sign_in_token_auth_user_html: "%{name} vypol overovanie kódom z e-mailu pre %{target}"
         disable_user_html: "%{name} zakázal prihlásenie používateľovi %{target}"
         enable_custom_emoji_html: "%{name} povolil/a emotikonu %{target}"
         enable_relay_html: "%{name} zapol preposielací server %{target}"
-        enable_sign_in_token_auth_user_html: "%{name} zapol overovanie kódom z e-mailu pre %{target}"
         enable_user_html: "%{name} povolil/a prihlásenie pre používateľa %{target}"
         listable_tag_html: sa môže odporúčať
         memorialize_account_html: "%{name} zmenil/a účet %{target} na pamätnú stránku"
@@ -914,9 +909,7 @@ sk:
       disable: Vypni
       disabled: Vypnutý
       enable: Povoľ
-      enable_hint: Ak povolíš, tvoj server bude odoberať všetky verejné príspevky z tohto mostu, a začne posielať verejné príspevky tvojho servera na tento most.
       enabled: Povolené
-      inbox_url: URL adresa mostu
       pending: Čaká sa na povolenie od prechodného mostu
       save_and_enable: Ulož a povoľ
       setup: Nastav prepojenie s mostom
@@ -944,7 +937,6 @@ sk:
         silence_description_html: Účet uvidia iba ľudia, ktorí ho už sledujú alebo si ho vyhľadajú. Tým sa výrazne obmedzí jeho dosah. Zásah možno kedykoľvek zvrátiť. Uzavrie všetky hlásenia týkajúce sa tohto účtu.
         suspend_description_html: Účet aj jeho obsah budú nedostupné a neskôr sa odstránia. S účtom nebude možné interagovať. Zásah možno zvrátiť do 30 dní. Uzavrie všetky hlásenia týkajúce sa tohto účtu.
         warn_description_html: Odošle používateľovi upozornenie bez vykonania ďalších zásahov.
-      actions_description_html: Vyberte, ako chcete vyriešiť toto hlásenie. Ak voči nahlásenému účtu vykonáte sankčný zásah, účet dostane upozornenie e-mailom, okrem prípadov v kategórii <strong>Spam</strong>.
       actions_description_remote_html: Vyberte, ako chcete vyriešiť toto hlásenie. Rozhodnutie ovplyvní iba to, ako <strong>váš</strong> server komunikuje s týmto vzdialeným účtom a spracúva jeho obsah.
       actions_no_posts: K tomuto hláseniu nie sú priradené žiadne príspevky na odstránenie
       add_to_report: Pridaj viac do hlásenia

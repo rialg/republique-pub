@@ -185,7 +185,10 @@ export const MiniAccountLink: React.FC<
 
 interface AccountButton
   extends
-    Pick<MiniNavigationLinkProps, 'tooltipPlacement' | 'withMenuIndicator'>,
+    Pick<
+      MiniNavigationLinkProps,
+      'tooltipPlacement' | 'withMenuIndicator' | 'badgeCount' | 'badgeType'
+    >,
     React.ComponentPropsWithRef<'button'> {}
 
 export const AccountButton: React.FC<AccountButton> = ({
@@ -198,9 +201,7 @@ export const AccountButton: React.FC<AccountButton> = ({
     <MiniNavigationLink
       as='button'
       icon={{
-        customIcon: (
-          <Avatar size={20} account={account} className={classes.avatar} />
-        ),
+        customIcon: <Avatar size={20} account={account} />,
       }}
       {...otherProps}
     >
